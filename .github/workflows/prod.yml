@@ -42,7 +42,7 @@ jobs:
 
       - name: "deploy to vercel"
         env:
-          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOEKN }}
           VITE_APP_KEY: ${{ vars.VITE_APP_KEY }}
           VITE_JS_KEY: ${{ vars.VITE_JS_KEY }}
         run: |
