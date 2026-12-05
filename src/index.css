@@ -1,0 +1,27 @@
+:root {
+  --accent: #5141c6;
+  --muted: #5e5b70;
+  font-family: 'Inter', system-ui, sans-serif;
+  line-height: 1.5;
+  color: #202039;
+  background: #f8f7fc;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body,
+p {
+  margin: 0;
+}
+
+input,
+button {
+  font: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}

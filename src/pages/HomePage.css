@@ -1,0 +1,31 @@
+.account-card .logout-button {
+  border-color: #d9d5f3;
+  background: #f3f1ff;
+  color: var(--accent);
+}
+
+.account-card .logout-button:hover:enabled {
+  background: #eae6ff;
+}
+
+.account-details {
+  margin: 0 0 20px;
+  padding: 14px 16px;
+  border-radius: 8px;
+  background: #f7f6fc;
+}
+
+.account-details dt {
+  color: var(--muted);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.account-details dd {
+  margin: 4px 0 0;
+  overflow-wrap: anywhere;
+}
+
+.account-card .account-details + .error {
+  margin-bottom: 16px;
+}
