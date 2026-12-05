@@ -5,8 +5,9 @@ on:
 
 
 jobs:
-  ci:
+  cicd:
     runs-on: ubuntu-latest
+    environment: preprod
 
     steps:
       - name: "setup nodejs"
@@ -26,6 +27,9 @@ jobs:
       - name: "install dependencies"
         run: npm install 
 
+      - name: "install vercel cli"
+        run: "npm i -g vercel"
+
       - name: "list directory"
         run: "ls"
 
@@ -35,3 +39,6 @@ jobs:
       - name: "create project build"
         run: "npm run build"
 
+
+      - name: "deploy to vercel"
+        run: vercel --prod --token=${{secrets.VERCEL_TOKEN}} --confirm --name=auth-pre-prod
