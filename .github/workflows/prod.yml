@@ -1,4 +1,4 @@
-name: "CI CD Pipeline for auth frontend preprod"
+name: "CI CD Pipeline for auth frontend PROD"
 
 on:
   workflow_dispatch:
